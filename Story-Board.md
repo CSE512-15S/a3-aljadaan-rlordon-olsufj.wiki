@@ -6,4 +6,4 @@ The initial plan was to allow the users to compare U.S. national weather data fo
 ![The initial visual display](http://i.imgur.com/oy6KrhN.jpg)
 
 # Data Source and Transformation
-At the suggestion of a colleague earning his PhD in Atmospheric Science at the University of Utah, we obtained our data from the [https://www.ncdc.noaa.gov/](National Oceanic and Atmospheric Association (NOAA) National Centers for Environmental Information (NCEI).)
+At the suggestion of a colleague earning his PhD in Atmospheric Science at the University of Utah, we obtained our data from the [National Oceanic and Atmospheric Administration's (NOAA) National Centers for Environmental Information (NCEI).](https://www.ncdc.noaa.gov/)
